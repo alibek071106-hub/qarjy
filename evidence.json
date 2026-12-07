@@ -1,0 +1,13 @@
+{
+  "repo_url": null,
+  "app_version": "1.0.0",
+  "python_version": "3.12.14",
+  "pyside_version": "6.12.0",
+  "sqlite_version": "3.53.1",
+  "platform": "Linux x86_64 · Qt offscreen",
+  "checked_on": "2026-12-07",
+  "test_command": "QT_QPA_PLATFORM=offscreen python -m unittest discover -s tests -v",
+  "test_summary": "27 автоматтандырылған тест сәтті өтті. Интерфейстегі 48 бағытталған ауысу 960 × 650 px терезеде нақты батырма басу арқылы тексерілді.",
+  "launch_command": "python main.py",
+  "demo_result": "Оқу деректері: 60 000 ₸ лимиттен 42 000 ₸ жұмсалған. 3 500 ₸ шығын қосқанда жалпы шығын 45 500 ₸ болып, 14 500 ₸ қалды. Көмекші сол қалдықты дерекқордан есептеп көрсетті."
+}
